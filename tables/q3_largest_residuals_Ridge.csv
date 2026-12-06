@@ -1,0 +1,9 @@
+,cylinders,displacement,horsepower,weight,acceleration,model_year,origin,name,actual,predicted,residual
+322,4,86.0,65.0,2110,17.9,80,japan,mazda glc,46.6,32.68,13.92
+326,4,90.0,48.0,2335,23.7,80,europe,vw dasher (diesel),43.4,32.3,11.1
+329,4,91.0,67.0,1850,13.8,80,japan,honda civic 1500 gl,44.6,34.45,10.15
+270,4,134.0,95.0,2515,14.8,78,japan,toyota celica gt liftback,21.1,28.62,-7.52
+155,6,250.0,72.0,3158,19.5,75,usa,ford maverick,15.0,22.14,-7.14
+54,4,72.0,69.0,1613,18.0,71,japan,datsun 1200,35.0,28.14,6.86
+330,4,85.0,,1835,17.3,80,europe,renault lecar deluxe,40.9,34.09,6.81
+320,4,119.0,92.0,2434,15.0,80,japan,datsun 510 hatchback,37.0,30.54,6.46

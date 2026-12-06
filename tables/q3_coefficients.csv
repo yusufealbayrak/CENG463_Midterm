@@ -1,0 +1,10 @@
+,OLS,Ridge,Lasso
+cylinders,-0.4707,-0.3719,-0.0
+displacement,2.2343,1.63,0.0
+horsepower,-1.2193,-1.2143,-0.4784
+weight,-5.4388,-5.0302,-4.6816
+acceleration,-0.075,-0.1397,-0.0
+model_year,2.8751,2.8166,2.6819
+origin_europe,1.2479,1.1366,0.0859
+origin_japan,0.5299,0.5124,-0.0
+origin_usa,-1.7778,-1.649,-1.4302

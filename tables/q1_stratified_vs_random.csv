@@ -1,0 +1,5 @@
+,train,train,train,validation,validation,validation,test,test,test
+,mean,std,max,mean,std,max,mean,std,max
+method,,,,,,,,,
+random,0.369,0.27,1.108,0.782,0.538,1.994,0.992,0.719,2.775
+stratified,0.004,0.0,0.004,0.007,0.0,0.007,0.007,0.0,0.007

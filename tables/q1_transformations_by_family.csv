@@ -1,0 +1,5 @@
+,imputation,scaling,one-hot encoding
+Logistic Regression,yes,required,yes
+Gaussian Naive Bayes,yes,not required (per-feature variance),yes
+k-NN,yes,required,yes
+Trees / ensembles,yes,not needed (split thresholds),yes (sklearn trees need numeric input)

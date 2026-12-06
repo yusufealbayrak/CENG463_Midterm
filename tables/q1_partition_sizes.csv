@@ -1,0 +1,4 @@
+,n,churn_rate_%
+train,4225,26.53
+validation,1409,26.54
+test,1409,26.54

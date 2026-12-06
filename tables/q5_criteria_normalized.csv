@@ -1,0 +1,5 @@
+,performance,robustness,interpretability,cost,simplicity,weighted total
+LogReg,0.9554,0.7834,1.0,0.9485,1.0,0.9333
+GradientBoosting,1.0,1.0,0.25,0.4688,0.25,0.6953
+RandomForest,0.7487,0.9202,0.25,0.0,0.5,0.5586
+GaussianNB,0.0,0.0,0.75,0.9586,1.0,0.4063

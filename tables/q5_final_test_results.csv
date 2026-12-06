@@ -1,0 +1,5 @@
+model,Accuracy,Macro-F1,ROC-AUC,PR-AUC,recall_churn,precision_churn
+LogReg (selected),0.8006,0.7306,0.8406,0.6265,0.5481,0.6467
+GaussianNB,0.7048,0.6822,0.8185,0.6209,0.8262,0.4682
+RandomForest,0.7991,0.7249,0.8418,0.6552,0.5267,0.6502
+GradientBoosting,0.8041,0.727,0.8461,0.6611,0.5134,0.6713

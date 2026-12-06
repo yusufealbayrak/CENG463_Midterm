@@ -1,0 +1,22 @@
+feature,dtype,missing_NaN,blank_strings,unique,min,median,max,iqr_outliers,rarest_level
+customerID,object,0,0,7043,-,-,-,-,7590-VHVEG (1)
+gender,object,0,0,2,-,-,-,-,Female (3488)
+SeniorCitizen,int64,0,0,2,0,0.0,1,1142,
+Partner,object,0,0,2,-,-,-,-,Yes (3402)
+Dependents,object,0,0,2,-,-,-,-,Yes (2110)
+tenure,int64,0,0,73,0,29.0,72,0,
+PhoneService,object,0,0,2,-,-,-,-,No (682)
+MultipleLines,object,0,0,3,-,-,-,-,No phone service (682)
+InternetService,object,0,0,3,-,-,-,-,No (1526)
+OnlineSecurity,object,0,0,3,-,-,-,-,No internet service (1526)
+OnlineBackup,object,0,0,3,-,-,-,-,No internet service (1526)
+DeviceProtection,object,0,0,3,-,-,-,-,No internet service (1526)
+TechSupport,object,0,0,3,-,-,-,-,No internet service (1526)
+StreamingTV,object,0,0,3,-,-,-,-,No internet service (1526)
+StreamingMovies,object,0,0,3,-,-,-,-,No internet service (1526)
+Contract,object,0,0,3,-,-,-,-,One year (1473)
+PaperlessBilling,object,0,0,2,-,-,-,-,No (2872)
+PaymentMethod,object,0,0,4,-,-,-,-,Credit card (automatic) (1522)
+MonthlyCharges,float64,0,0,1585,18.25,70.35,118.75,0,
+TotalCharges,object,0,11,6531,-,-,-,-,607.7 (1)
+Churn,object,0,0,2,-,-,-,-,Yes (1869)

@@ -1,0 +1,9 @@
+path,n_train,churn_rate,predicted
+Contract_Month-to-month <= 0.50 AND MonthlyCharges <= 93.78 AND OnlineSecurity_No <= 0.50,1138,0.022,No churn
+Contract_Month-to-month > 0.50 AND InternetService_Fiber optic <= 0.50 AND tenure > 3.50,699,0.202,No churn
+Contract_Month-to-month > 0.50 AND InternetService_Fiber optic > 0.50 AND tenure > 15.50,640,0.417,No churn
+Contract_Month-to-month > 0.50 AND InternetService_Fiber optic > 0.50 AND tenure <= 15.50,633,0.694,Churn
+Contract_Month-to-month > 0.50 AND InternetService_Fiber optic <= 0.50 AND tenure <= 3.50,354,0.438,No churn
+Contract_Month-to-month <= 0.50 AND MonthlyCharges <= 93.78 AND OnlineSecurity_No > 0.50,304,0.095,No churn
+Contract_Month-to-month <= 0.50 AND MonthlyCharges > 93.78 AND TotalCharges > 6623.50,247,0.069,No churn
+Contract_Month-to-month <= 0.50 AND MonthlyCharges > 93.78 AND TotalCharges <= 6623.50,210,0.229,No churn

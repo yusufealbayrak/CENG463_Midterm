@@ -1,0 +1,11 @@
+Reported run (outputs saved in CENG463_Midterm.ipynb)
+  OS: Windows 11 (10.0.26200)
+  CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel, 16 logical cores
+  Python 3.13.9 | scikit-learn 1.7.2 | pandas 2.3.3 | numpy 2.3.5 | matplotlib 3.10.6
+
+Reproducibility re-run
+  OS: Linux x86_64 (glibc 2.39), 2 cores
+  Same package versions; full notebook run about 11 minutes
+  Q1-Q3 and all non-Gradient-Boosting results identical; Gradient Boosting tuning differs because of a CV near-tie (see report Section 6.5)
+
+Seed: 42 everywhere

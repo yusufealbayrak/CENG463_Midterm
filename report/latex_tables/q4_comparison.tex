@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrr}
+\toprule
+model & CV Macro-F1 (train) & val Macro-F1 & val Accuracy & train time (s) & inference time for 1409 rows (ms) \\
+\midrule
+DecisionTree & 0.714 & 0.705 & 0.759 & 0.028 & 7.620 \\
+RandomForest & 0.728 & 0.706 & 0.793 & 0.460 & 54.758 \\
+AdaBoost & 0.733 & 0.730 & 0.803 & 0.366 & 18.820 \\
+GradientBoosting & 0.731 & 0.724 & 0.802 & 0.421 & 8.477 \\
+LogReg (Q2 reference) & 0.735 & 0.731 & 0.803 & 0.036 & 7.149 \\
+\bottomrule
+\end{tabular}

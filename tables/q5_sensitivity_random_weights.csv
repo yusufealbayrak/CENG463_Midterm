@@ -1,0 +1,5 @@
+,share of random weightings won
+LogReg,0.981
+GaussianNB,0.0
+RandomForest,0.0
+GradientBoosting,0.019

@@ -1,0 +1,10 @@
+feature,dtype,missing_NaN,blank_strings,unique,min,median,max,iqr_outliers,rarest_level
+mpg,float64,0,0,129,9.0,23.0,46.6,1,
+cylinders,int64,0,0,5,3,4.0,8,0,
+displacement,float64,0,0,82,68.0,148.5,455.0,0,
+horsepower,float64,6,0,93,46.0,93.5,230.0,10,
+weight,int64,0,0,351,1613,2803.5,5140,0,
+acceleration,float64,0,0,95,8.0,15.5,24.8,7,
+model_year,int64,0,0,13,70,76.0,82,0,
+origin,object,0,0,3,-,-,-,-,europe (70)
+name,object,0,0,305,-,-,-,-,mazda glc deluxe (1)

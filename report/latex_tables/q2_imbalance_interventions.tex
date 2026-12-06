@@ -1,0 +1,10 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+model & intervention & recall (no churn) & recall (churn) & precision (churn) & Accuracy & Macro-F1 & FN (missed churners) \\
+\midrule
+LogReg & none & 0.899 & 0.537 & 0.657 & 0.803 & 0.731 & 173 \\
+ & class\_weight=balanced & 0.728 & 0.786 & 0.510 & 0.743 & 0.713 & 80 \\
+kNN & none & 0.876 & 0.551 & 0.617 & 0.790 & 0.721 & 168 \\
+ & train-only oversampling & 0.631 & 0.826 & 0.447 & 0.683 & 0.663 & 65 \\
+\bottomrule
+\end{tabular}

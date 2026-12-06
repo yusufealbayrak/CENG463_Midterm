@@ -1,0 +1,2 @@
+model A,model B,observed diff (A-B),CI 2.5%,CI 97.5%,share of resamples with A>B,B,n (validation)
+GradientBoosting,LogReg,-0.0069,-0.024,0.0104,0.2234,5000,1409

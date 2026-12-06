@@ -1,0 +1,17 @@
+,tenure,MonthlyCharges,TotalCharges,Contract,InternetService,PaymentMethod,TechSupport,OnlineSecurity,y_true,p_churn,error_type,margin
+4819,53,19.75,1052.35,Two year,No,Bank transfer (automatic),No internet service,No internet service,1,0.003,FN (missed churner),confident
+5441,70,65.3,4759.75,Two year,DSL,Credit card (automatic),Yes,Yes,1,0.005,FN (missed churner),confident
+4795,53,20.8,1021.8,One year,No,Bank transfer (automatic),No internet service,No internet service,1,0.008,FN (missed churner),confident
+430,61,19.4,1182.55,Month-to-month,No,Mailed check,No internet service,No internet service,1,0.014,FN (missed churner),confident
+5992,65,72.45,4653.85,One year,DSL,Credit card (automatic),No,Yes,1,0.019,FN (missed churner),confident
+4149,71,49.35,3515.25,Two year,DSL,Electronic check,No,No,1,0.021,FN (missed churner),confident
+3971,25,24.75,692.1,Two year,No,Credit card (automatic),No internet service,No internet service,1,0.021,FN (missed churner),confident
+4539,67,79.7,5293.4,Two year,DSL,Electronic check,No,Yes,1,0.025,FN (missed churner),confident
+5474,1,84.6,84.6,Month-to-month,Fiber optic,Electronic check,No,No,0,0.813,FP (false alarm),confident
+3735,2,84.05,134.05,Month-to-month,Fiber optic,Electronic check,No,No,0,0.809,FP (false alarm),confident
+4124,19,94.95,1760.25,Month-to-month,Fiber optic,Electronic check,No,No,0,0.777,FP (false alarm),confident
+7029,6,44.4,263.05,Month-to-month,DSL,Electronic check,No,No,0,0.763,FP (false alarm),confident
+6715,11,89.2,990.3,Month-to-month,Fiber optic,Electronic check,No,No,0,0.761,FP (false alarm),confident
+6912,9,85.5,791.7,Month-to-month,Fiber optic,Electronic check,No,No,0,0.754,FP (false alarm),confident
+4639,26,93.6,2404.1,Month-to-month,Fiber optic,Electronic check,No,No,0,0.751,FP (false alarm),confident
+886,7,84.35,609.65,Month-to-month,Fiber optic,Electronic check,No,No,0,0.749,FP (false alarm),confident
